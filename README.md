@@ -196,10 +196,10 @@ D0 (LSB) is in BLUE
 
 # Author
 
-Krishna Gupta,
-Pre-Final Year,
+Kartik Yadav,
+Final Year,
 Bachelors of Technology, Electronics and Communications Engineering
-Jaypee Institute of Information Technology, Sector 62, Noida
+IIIT Nagpur 
 
 # Acknowledgements
 
