@@ -200,7 +200,6 @@ Kartik Yadav,
 Final Year,
 Bachelors of Technology, Electronics and Communications Engineering
 IIIT Nagpur 
-
 # Acknowledgements
 
 - FOSSEE
